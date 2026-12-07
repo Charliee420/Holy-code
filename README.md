@@ -4,14 +4,20 @@
 
 **Grinding LeetCode in C++ & SQL — fueled by caffeine, pure willpower, and dog/cat memes.** 🐾
 
-[![LeetCode Profile](https://shields.io)](https://leetcode.com)
-[![GitHub](https://shields.io)](https://github.com)
-![Language](https://shields.io)
+<a href="https://leetcode.com">
+  <img src="./leetcode.webp" height="28" alt="LeetCode Profile"/>
+</a>
+&nbsp;
+<a href="https://github.com">
+  <img src="./GitHub.png" height="28" alt="GitHub"/>
+</a>
+&nbsp;
+<img src="./C.jpg" height="28" alt="C++ & SQL"/>
 
-<br>
+<br><br>
 
 <!-- Me furiously typing C++ code before the contest ends -->
-<img src="https://giphy.com" width="320" alt="Cat furiously typing code"/>
+<img src="./Typing.gif" width="320" alt="Cat furiously typing code"/>
 
 *Actual footage of me writing `O(n²)` brute force when `O(n)` exists.*
 
@@ -31,7 +37,7 @@ Welcome to **Holy-code**! Every accepted solution here is auto-synced straight f
 
 <div align="center">
   <!-- This is fine dog when getting TLE -->
-  <img src="https://giphy.com" width="320" alt="This is fine dog"/>
+  <img src="./fine.gif" width="320" alt="This is fine dog"/>
   <br>
   <sub><i>Me watching my memory limit exceed while my code still passes locally.</i></sub>
 </div>
@@ -51,13 +57,18 @@ Every folder above follows `<Problem_Number>-<problem-slug>` and packs:
 <div align="center">
 
 <!-- Vibing cat celebrating Beats 100% -->
-<img src="https://giphy.com" width="300" alt="Vibing cat celebrating"/>
+<img src="./vibe.gif" width="300" alt="Vibing cat celebrating"/>
 
 ### 🔗 Connect With Me
-[![LeetCode](https://shields.io)](https://leetcode.com)
-[![GitHub](https://shields.io)](https://github.com)
+<a href="https://leetcode.com">
+  <img src="./leetcode.webp" height="28" alt="LeetCode"/>
+</a>
+&nbsp;
+<a href="https://github.com">
+  <img src="./GitHub.png" height="28" alt="GitHub"/>
+</a>
 
-<br>
+<br><br>
 
 ⭐ **Drop a star if you're on the LeetCode grind too!** 🐶🐱
 
